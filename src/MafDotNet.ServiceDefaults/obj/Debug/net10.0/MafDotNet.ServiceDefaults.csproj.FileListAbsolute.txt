@@ -1,0 +1,12 @@
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/bin/Debug/net10.0/MafDotNet.ServiceDefaults.deps.json
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/bin/Debug/net10.0/MafDotNet.ServiceDefaults.dll
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/bin/Debug/net10.0/MafDotNet.ServiceDefaults.pdb
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.AssemblyInfo.cs
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.dll
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/refint/MafDotNet.ServiceDefaults.dll
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.pdb
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/ref/MafDotNet.ServiceDefaults.dll

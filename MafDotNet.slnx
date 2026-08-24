@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MafDotNet.Api/MafDotNet.Api.csproj" />
+    <Project Path="src/MafDotNet.AppHost/MafDotNet.AppHost.csproj" />
+    <Project Path="src/MafDotNet.ServiceDefaults/MafDotNet.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
