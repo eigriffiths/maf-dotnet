@@ -17,7 +17,7 @@ var modelName = builder.Configuration["Ollama:ModelName"]
 IChatClient chatClient = new OllamaApiClient(new Uri(endpoint), modelName);
 builder.Services.AddKeyedSingleton("gandalf", chatClient);
 
-builder.AddAIAgent("gandalf", instructions: "you are a helpful wizard", description: "an aggent called gandalf", chatClientServiceKey: "gandalf");
+builder.AddAIAgent("gandalf", instructions: "you are a helpful wizard", description: "an agent called gandalf", chatClientServiceKey: "gandalf");
 
 builder.Services.AddOpenAIResponses();
 builder.Services.AddOpenAIConversations();

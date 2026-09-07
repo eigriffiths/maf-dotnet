@@ -10,3 +10,4 @@
 /Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/refint/MafDotNet.ServiceDefaults.dll
 /Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.pdb
 /Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/ref/MafDotNet.ServiceDefaults.dll
+/Users/emyrgriffiths/Documents/_code/maf-dotnet/src/MafDotNet.ServiceDefaults/obj/Debug/net10.0/MafDotNet.ServiceDefaults.sourcelink.json
